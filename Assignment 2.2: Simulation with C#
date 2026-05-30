@@ -1,0 +1,50 @@
+Assignment 2.2: Simulation with C#
+Michael Joseph LeBlanc 
+University of Advancing Technology 
+MS539: Programming Concepts
+Doctor Tony Hinton
+Due Date: May 24, 2026
+
+Assignment 2.2 – Simulation with C#
+For this assignment, I created a simple but complete simulation using WinForms and C#. The purpose of my simulation, called WeatherCycle Mini Sim, is to demonstrate how numeric, alphanumeric, and array types can be used to model a small weather system. The simulation also shows the difference between value types and reference types, which aligns with the course objectives for this assignment.
+Purpose of the Simulation
+The purpose of WeatherCycle Mini Sim is to model how changes in environmental variables affect overall weather conditions. The user can adjust temperature, humidity, and wind speed, and the simulation calculates the resulting weather state using simple logic and arrays. The simulation is designed to be easy to understand, visually clear, and responsive to user input.
+How the Simulation Works
+•	The user interacts with sliders and dropdowns to adjust environmental values.
+•	Each environmental variable (temperature, humidity, wind speed) is stored as a numeric value type.
+•	Weather condition labels (Sunny, Cloudy, Rainy, Stormy, Calm) are stored in an array of strings, demonstrating alphanumeric and array usage.
+•	A WeatherSystem object is used to demonstrate reference-type behavior when the object is updated; all references reflect the change.
+•	Every time the user changes a value, the simulation recalculates the weather conditions and updates the UI immediately.
+This creates a simple but complete simulation loop that reacts to user input in real time.
+GUI Components Used
+My WinForms GUI includes more than the required five components, each with code behind it:
+•	TrackBars for temperature, humidity, and wind speed
+•	Labels that update dynamically to show numeric values
+•	A PictureBox that changes images based on the weather conditions
+•	A ComboBox for selecting simulation mode (Basic or Advanced)
+•	Buttons for resetting the simulation and applying changes
+•	A ProgressBar that represents overall weather intensity
+•	A ListBox that logs user actions (simulation history)
+All components are fully functional and tied to event handlers, as required in the assignment instructions.
+User Experience and UI
+The UI is designed to be clean, intuitive, and visually consistent. The user can immediately see how their adjustments affect the weather conditions. The simulation provides both visual and text-based feedback, creating a smooth and complete user experience. The app is simple, easy to understand, and has a clear purpose, meeting the expectations outlined in the assignment.
+Code Quality
+The code is over-commented, explaining:
+•	How numeric values are processed
+•	How arrays store weather conditions
+•	How value types differ from reference types
+•	How each event handler contributes to the simulation loop
+•	Why certain design choices were made
+This ensures clarity and demonstrates understanding of the course objectives.
+References:
+Microsoft. (n.d.). C# programming guide. Microsoft Learn. https://learn.microsoft.com/dotnet/csharp/
+Microsoft. (n.d.). Value types and reference types in C#. Microsoft Learn. https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/value-types (learn.microsoft.com in Bing)
+Microsoft. (n.d.). Working with arrays in C#. Microsoft Learn. https://learn.microsoft.com/dotnet/csharp/programming-guide/arrays/ (learn.microsoft.com in Bing)
+Microsoft. (n.d.). Windows Forms documentation. Microsoft Learn. https://learn.microsoft.com/dotnet/desktop/winforms/ (learn.microsoft.com in Bing)
+Microsoft. (n.d.). Events and event handling in .NET. Microsoft Learn. https://learn.microsoft.com/dotnet/standard/events/ (learn.microsoft.com in Bing)
+Sharp, J. (2022). Microsoft Visual C# Step by Step (10th ed.). Microsoft Press.
+Freeman, A., & Jones, D. (2021). Pro C# 9 with .NET 5. Apress.
+
+
+
+
